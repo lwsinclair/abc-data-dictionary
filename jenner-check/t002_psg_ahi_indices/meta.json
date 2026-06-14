@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_psg_ahi_indices",
+  "source_file": "scripts/prepare-abc-for-nsrr.sas",
+  "source_blob_sha": "b6b0518ee5344b72e8bc8656109aa47dca7f5db4",
+  "source_commit": "bd025b7554d0f8197eba178f9c42dce3268694e4",
+  "tier": "mock_data",
+  "notes": "abc_psg DATA step verbatim: AHI/OAHI/CAHI/CAI/OAI/HI indices (events/hour) from PSG event counts + slpprdp, plus the NSRR rename block. Mock abcpsg (9 rows = 3 subjects x 3 visits) supplies the 66 raw event/architecture/saturation columns; index arithmetic, renames, keep, sort are upstream unchanged. PRINT+MEANS added to surface results."
+}

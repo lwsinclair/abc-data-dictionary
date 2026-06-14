@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-14T11:18:17.196269+00:00",
+  "_captured_run_id": "r_019ec5da24ec7623bebb047d97d086f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote abc_baseline_f_harmonized (7 rows, 13 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

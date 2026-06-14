@@ -1,0 +1,32 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA abcpsg
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote abcpsg (9 rows, 66 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA abc_psg
+
+
+NOTE: Read 9 rows from abcpsg.
+NOTE: Wrote abc_psg (9 rows, 33 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=abc_psg
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from abc_psg.
+NOTE: Wrote abc_psg (9 rows, 33 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=abc_psg
+
+NOTE: PROC PRINT completed: 6 observations printed, 8 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

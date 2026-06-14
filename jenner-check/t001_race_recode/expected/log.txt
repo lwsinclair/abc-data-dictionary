@@ -1,0 +1,34 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA redcap
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote redcap (10 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA abc_screening
+
+
+NOTE: Read 10 rows from redcap.
+NOTE: Wrote abc_screening (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=abc_screening
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from abc_screening.
+NOTE: Wrote abc_screening (9 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=abc_screening
+
+NOTE: PROC PRINT completed: 9 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_ethnicity.spec.json
+NOTE: ODS plot written: freq_race.spec.json
+NOTE: PROC FREQ statement used.

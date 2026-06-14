@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_harmonize_covariates",
+  "source_file": "scripts/prepare-abc-for-nsrr.sas",
+  "source_blob_sha": "b6b0518ee5344b72e8bc8656109aa47dca7f5db4",
+  "source_commit": "bd025b7554d0f8197eba178f9c42dce3268694e4",
+  "tier": "mock_data",
+  "notes": "abc_baseline_f_harmonized DATA step + the two harmonized-dataset QC procs (PROC MEANS extremes, PROC FREQ categoricals). Maps ABC covariates to NSRR harmonized vars: age ceiling at 90, age>89 flag, sex/race/ethnicity label recodes, BMI passthrough, harmonized AHI + total-sleep-duration. Mock abc_baseline_f (7 rows) spans the category and age-ceiling edges. Recodes, formats, keep and both QC procs are upstream verbatim."
+}

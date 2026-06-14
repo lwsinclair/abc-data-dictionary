@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_race_recode",
+  "source_file": "scripts/prepare-abc-for-nsrr.sas",
+  "source_blob_sha": "b6b0518ee5344b72e8bc8656109aa47dca7f5db4",
+  "source_commit": "bd025b7554d0f8197eba178f9c42dce3268694e4",
+  "tier": "mock_data",
+  "notes": "abc_screening DATA step verbatim: array-summed 7-category race recode from REDCap eligibility flags, filtered to screening_arm_0. Mock redcap dataset (10 rows) supplies the elig_race* flags the step reads; recoding/sort/print/freq logic is upstream unchanged."
+}

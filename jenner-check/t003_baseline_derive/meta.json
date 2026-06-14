@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_baseline_derive",
+  "source_file": "scripts/prepare-abc-for-nsrr.sas",
+  "source_blob_sha": "b6b0518ee5344b72e8bc8656109aa47dca7f5db4",
+  "source_commit": "bd025b7554d0f8197eba178f9c42dce3268694e4",
+  "tier": "mock_data",
+  "notes": "abc_baseline DATA step: BMI from paired weight/height, age at randomization from dates, days-to-surgery + surgery_occurred flag, ESS total over the 8 shq_* items (negatives->missing). Mock redcap (5 rows) supplies randomization/anthropometry/date/shq_* fields. Derivations, renames, keep, partial-baseline, sorts upstream verbatim; the three ESS variable lists written as the explicit eight shq_* items (same contiguous block the upstream shq_sitread--shq_stoppedcar name-range selects). PRINT+MEANS added to surface results."
+}

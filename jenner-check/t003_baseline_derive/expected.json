@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-14T11:16:48.920336+00:00",
+  "_captured_run_id": "r_019ec5d8f86e74f0b2b45ec0fa0da820",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote abc_baseline (4 rows, 22 columns).",
+    "PROC PRINT completed: 4 observations printed, 12 variables",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
